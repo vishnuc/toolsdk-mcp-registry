@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Itsha",
+  "packageName": "@toolsdk-remote/itsha",
+  "description": "Hosted MCP server for Itsha, a life workspace: read, add and update to-do lists, reminders, notes, planners, trackers and documents. OAuth sign-in; works with a free Itsha account. No delete tools.",
+  "readme": "https://itsha.com/mcp/docs",
+  "runtime": "node",
+  "logo": "https://itsha.com/itsha-icon-512.png",
+  "author": "Itsha",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://itsha.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["itsha.read", "itsha.write", "offline_access"]
+      }
+    }
+  ]
+}
